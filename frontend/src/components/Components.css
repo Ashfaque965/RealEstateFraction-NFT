@@ -1,0 +1,337 @@
+/* Additional component styles */
+
+/* Property Card */
+.property-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.property-card:hover {
+  transform: translateY(-5px);
+}
+
+.property-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.property-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.property-details {
+  padding: 1.5rem;
+}
+
+.property-address {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.property-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.property-stats .stat {
+  flex: 1;
+  text-align: center;
+}
+
+.property-stats .label {
+  display: block;
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin-bottom: 0.25rem;
+}
+
+.property-stats .value {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #667eea;
+}
+
+/* Revenue History */
+.revenue-history {
+  margin-top: 1.5rem;
+}
+
+.revenue-history h3 {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: #374151;
+}
+
+.empty-state {
+  text-align: center;
+  color: #9ca3af;
+  padding: 2rem;
+  font-style: italic;
+}
+
+.revenue-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+  transition: background-color 0.2s;
+}
+
+.revenue-item:hover {
+  background-color: #f9fafb;
+}
+
+.revenue-item.claimed {
+  background-color: #f3f4f6;
+  opacity: 0.7;
+}
+
+.revenue-item.unclaimed {
+  background-color: #eff6ff;
+  border-left: 4px solid #3b82f6;
+}
+
+.revenue-info {
+  flex: 1;
+}
+
+.revenue-description {
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.25rem;
+}
+
+.revenue-date {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.revenue-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.revenue-amount {
+  font-weight: 600;
+  color: #059669;
+  font-size: 1.125rem;
+}
+
+.btn-claim {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-claim:hover {
+  background: #059669;
+}
+
+.claimed-badge {
+  color: #10b981;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* NFT Gallery */
+.nft-gallery {
+  margin-top: 1.5rem;
+}
+
+.nft-gallery h3 {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: #374151;
+}
+
+.nft-card {
+  background: #f9fafb;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s;
+  border: 2px solid #e5e7eb;
+}
+
+.nft-card:hover {
+  transform: scale(1.05);
+  border-color: #667eea;
+}
+
+.nft-image {
+  position: relative;
+  height: 150px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nft-placeholder {
+  font-size: 3rem;
+}
+
+.nft-icon {
+  font-size: 3rem;
+}
+
+.nft-info {
+  padding: 1rem;
+  text-align: center;
+}
+
+.token-id {
+  font-weight: 600;
+  color: #667eea;
+  margin-bottom: 0.5rem;
+}
+
+.view-on-opensea {
+  font-size: 0.875rem;
+  color: #3b82f6;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.view-on-opensea:hover {
+  color: #2563eb;
+}
+
+/* Loading States */
+.skeleton {
+  background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 50%, #f3f4f6 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: 4px;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Tooltips */
+.tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: help;
+}
+
+.tooltip:hover::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.5rem;
+  background: #1f2937;
+  color: white;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  white-space: nowrap;
+  z-index: 1000;
+  margin-bottom: 5px;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-success {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.badge-warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge-info {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.badge-error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Modal (if needed) */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  max-width: 500px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.modal-close:hover {
+  color: #374151;
+}
+
+/* Print styles */
+@media print {
+  .header,
+  .connect-button,
+  .btn,
+  .alert {
+    display: none;
+  }
+}

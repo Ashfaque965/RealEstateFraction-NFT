@@ -1,0 +1,57 @@
+{
+  "name": "RealEstateFraction NFT",
+  "description": "Tokenized fractional real estate ownership with automated revenue distribution",
+  "image": "ipfs://QmPropertyImage/image.png",
+  "external_url": "https://realestatefraction.io",
+  "attributes": [
+    {
+      "trait_type": "Property Address",
+      "value": "123 Main Street, New York, NY 10001"
+    },
+    {
+      "trait_type": "Property Type",
+      "value": "Residential Apartment"
+    },
+    {
+      "trait_type": "Total Property Value",
+      "value": "$1,000,000"
+    },
+    {
+      "trait_type": "Total Fractions",
+      "value": "1000"
+    },
+    {
+      "trait_type": "Fraction Number",
+      "value": "1"
+    },
+    {
+      "trait_type": "Ownership Percentage",
+      "value": "0.1%"
+    },
+    {
+      "trait_type": "SPV Entity",
+      "value": "RealEstateDAO SPV LLC"
+    },
+    {
+      "trait_type": "Purchase Date",
+      "value": "2026-02-13"
+    },
+    {
+      "trait_type": "Expected Annual Yield",
+      "value": "8%"
+    },
+    {
+      "trait_type": "Revenue Distribution",
+      "value": "Monthly"
+    }
+  ],
+  "properties": {
+    "category": "Real Estate",
+    "files": [
+      {
+        "uri": "ipfs://QmPropertyImage/image.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
